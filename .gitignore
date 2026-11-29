@@ -1,0 +1,12 @@
+# Raw ledger — personal, stays on this computer only
+raw-ledger.csv
+
+# LibreOffice lock files (appear while a file is open in Calc)
+.~lock.*#
+
+# Python's auto-generated cache
+__pycache__/
+
+# Saved web pages and browser captures — contain personal info and login cookies
+raw-ledger.html
+*.har
